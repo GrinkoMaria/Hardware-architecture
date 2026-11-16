@@ -17,11 +17,12 @@
 *   **Серийный номер системного блока:** PF12345
 
 **Скриншоты:**
-*   `Screenshots/task1_01_main.png`
-*   `Screenshots/task1_02_config.png`
-*   `Screenshots/task1_03_security.png`
-*   `Screenshots/task1_04_startup.png`
-*   `Screenshots/task1_05_restart.png`
+
+![Main](Screenshots/task1_01_main.png)
+![Config](Screenshots/task1_02_config.png)
+![Security](Screenshots/task1_03_security.png)
+![Startup](Screenshots/task1_04_startup.png)
+![Restart](Screenshots/task1_05_restart.png)
 
 ---
 
@@ -34,7 +35,8 @@
 С помощью клавиатуры (стрелки или клавиши `+`/`-`) в списке «Порядок приоритета загрузки» устройство **USB HDD** было перемещено на первую позицию, а системный диск **NVMe0** — на вторую. Изменения были сохранены.
 
 **Скриншоты:**
-*   `Screenshots/task2_01_boot_changed.png`
+
+![Порядок загрузки](Screenshots/task2_01_boot_changed.png)
 
 ---
 
@@ -48,8 +50,9 @@
 *Примечание:* В симуляторе перезагрузка для применения настроек не требуется.
 
 **Скриншоты:**
-*   `Screenshots/task3_01_secure_boot_initial.png`
-*   `Screenshots/task3_02_secure_boot_disabled.png`
+
+![Secure Boot Изначально](Screenshots/task3_01_secure_boot_initial.png)
+![Secure Boot Выключено](Screenshots/task3_02_secure_boot_disabled.png)
 
 ---
 
@@ -63,7 +66,8 @@
 *Особенность симулятора:* При попытке изменить настройки после установки пароля, запрос пароля не появляется, так как в эмуляторе эта функция безопасности ограничена. Однако, процедура установки и сброса пароля была отработана в полном объеме (пароль был успешно снят).
 
 **Скриншоты:**
-*   `Screenshots/task4_01_supervisor_password.png`
+
+![Пароль администратора](Screenshots/task4_01_supervisor_password.png)
 
 ---
 
@@ -77,7 +81,8 @@
 *Примечание:* Визуально в симуляторе порядок загрузки и другие настройки могут не измениться мгновенно, так как симулятор имеет ограничения эмуляции.
 
 **Скриншоты:**
-*   `Screenshots/task5_01_factory_reset.png`
+
+![Сброс настроек](Screenshots/task5_01_factory_reset.png)
 
 ---
 
@@ -90,7 +95,8 @@
 В данной модели (ThinkPad T14s Gen 5) классический пункт `USB BIOS Support` отсутствует. Вместо него были изучены настройки питания USB. Тумблер **Always On USB** был переключен в положение «Выкл.» и возвращен во «Вкл.» (а также изменен режим зарядки в аккумуляторе).
 
 **Скриншоты:**
-*   `Screenshots/task6_01_usb_settings.png`
+
+![Настройки USB](Screenshots/task6_01_usb_settings.png)
 
 ---
 
@@ -103,7 +109,8 @@
 В ходе поиска было обнаружено, что в архитектуре ThinkPad T14s Gen 5 (и интерфейсе симулятора) отдельный пункт выбора режима контроллера (AHCI/RAID/Intel RST) **отсутствует**. Это связано с тем, что современные NVMe-накопители работают напрямую по стандарту NVMe, и ручной выбор режима не требуется.
 
 **Скриншоты:**
-*   `Screenshots/task7_01_storage_mode.png`
+
+![Раздел Питание](Screenshots/task7_01_storage_mode.png)
 
 ---
 
@@ -116,7 +123,8 @@
 В меню «Запуск» была найдена и проверена опция **«В списке загрузочных устройств Опция F12»** (F12 Boot Menu). Убедились, что она находится в положении «Вкл.». Это позволяет вызывать временное меню выбора загрузочного устройства при старте, не меняя приоритеты в BIOS.
 
 **Скриншоты:**
-*   `Screenshots/task8_01_f12_boot_menu.png`
+
+![Опция F12](Screenshots/task8_01_f12_boot_menu.png)
 
 ---
 
@@ -129,7 +137,8 @@
 В нижней части раздела «Основное» был найден раздел для просмотра логов. В симуляторе указано: *«(симулятор не поддерживается)»*. Очистка логов в рамках виртуальной среды невозможна, однако расположение пункта зафиксировано для работы с реальным железом.
 
 **Скриншоты:**
-*   `Screenshots/task9_01_system_logs.png`
+
+![Журнал событий BIOS](Screenshots/task9_01_system_logs.png)
 
 ---
 
@@ -146,12 +155,13 @@
 6.  **Проверка:** После повторного входа (и ввода пароля) порядок загрузки сохранился (USB первый). После проверки пароль был сброшен, а порядок загрузки возвращен к исходному.
 
 **Скриншоты по шагам:**
-*   `Screenshots/task10_01_factory_reset.png`
-*   `Screenshots/task10_02_secure_boot.png`
-*   `Screenshots/task10_03_set_password.png`
-*   `Screenshots/task10_04_boot_order.png`
-*   `Screenshots/task10_05_save_exit.png`
-*   `Screenshots/task10_06_final_verification.png`
+
+![Шаг 1: Сброс](Screenshots/task10_01_factory_reset.png)
+![Шаг 2: Secure Boot](Screenshots/task10_02_secure_boot.png)
+![Шаг 3: Пароль](Screenshots/task10_03_set_password.png)
+![Шаг 4: Порядок загрузки](Screenshots/task10_04_boot_order.png)
+![Шаг 5: Сохранение](Screenshots/task10_05_save_exit.png)
+![Шаг 6: Проверка](Screenshots/task10_06_final_verification.png)
 
 ---
 **Вывод:** В ходе практической работы были успешно отработаны базовые и продвинутые навыки работы с интерфейсом UEFI BIOS на примере симулятора Lenovo ThinkPad. Изучена навигация, настройка безопасности, управление порядком загрузки и сброс параметров.
