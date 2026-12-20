@@ -1,0 +1,14 @@
+{
+  "discipline": "Архитектура аппаратных средств",
+  "repository": "Hardware-architecture",
+  "student": {
+    "name": "Гринко Мария",
+    "group": "РПО-3 2025"
+  },
+  "submission": {
+    "practiceDir": "Practice",
+    "homeworkDir": "HomeWork",
+    "controlWorksDir": "ControlWorks",
+    "theoryDir": "Theory"
+  }
+}
